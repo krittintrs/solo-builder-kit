@@ -17,6 +17,7 @@ Look at the current repo before assuming anything:
 - Does `CLAUDE.md` already exist? Does it already have an "Agent Team" / subagent section?
 - Does `docs/STATUS.md` exist? Read it if so, don't overwrite silently.
 - `git remote -v` — what's the repo host, if any.
+- **Default branch** — if the repo already has commits, this is a fact, not a decision: `git symbolic-ref refs/remotes/origin/HEAD` (or `git branch --show-current` if there's no remote yet). Don't ask an existing project what its default branch is, look it up.
 - Stack signals: `package.json`, framework config files, a `supabase/` folder, etc.
 - Is `.claude/agents/` already populated?
 
@@ -45,6 +46,8 @@ One section at a time. Lead with your recommended answer so the user can accept 
 | 1. Modern default | Next.js | Vercel | Supabase | default for almost everyone |
 | 2. Beginner all-in-one | Next.js / plain HTML | Firebase Hosting | Firebase | simple document-shaped data, fine with Google lock-in |
 | 3. Lightweight SPA | Vite + React | Vercel | Supabase | client-heavy, or want a clean frontend/backend split |
+
+**E. Default branch name.** Since this is a brand-new repo, there's no fact to look up, ask directly. Recommend `main` unless the user has a reason to use something else (e.g. `master` for consistency with an older personal convention).
 
 After Frame is settled, don't execute the 4.1 Step B build-out (claiming a URL, wiring the DB) yourself, that phase is deliberately hands-on. Instead write it as the first roadmap items in `STATUS.md` (see Step 3): claim URL → model hardest problem on mocks → wire real DB (timing depends on Scale) → iterate features.
 

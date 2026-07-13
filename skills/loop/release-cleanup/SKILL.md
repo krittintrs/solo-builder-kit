@@ -36,7 +36,8 @@ If only a phase completed (no version bump), commit and stop here.
 ## Step 5 — Git tag
 
 ```bash
-git log origin/main --oneline -5
+# <default-branch> is this project's default branch, see CLAUDE.md
+git log origin/<default-branch> --oneline -5
 git tag -a vX.Y.Z <merge-commit-sha> -m "vX.Y.Z — <one-line description>"
 git push origin vX.Y.Z
 ```

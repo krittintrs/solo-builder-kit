@@ -52,7 +52,7 @@ EOF
 
 ## Branch rules
 
-Follow this project's branch strategy from `CLAUDE.md` (default: rebase onto main before opening, merge via `--no-ff`, never fast-forward).
+Follow this project's branch strategy and default branch name from `CLAUDE.md` (default recommendation: rebase onto the default branch before opening, merge via `--no-ff`, never fast-forward).
 
 ## After opening
 

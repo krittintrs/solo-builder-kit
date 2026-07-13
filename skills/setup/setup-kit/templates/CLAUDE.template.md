@@ -60,7 +60,8 @@ Recap/triage/scope/plan run directly in the main session (see `solo-builder-kit`
 
 - **Commit Messages:** Conventional Commits (`type(scope): subject`), subject under 50 chars.
 - **Approval policy:** pre-approved auto-commit + PR flow once a plan is agreed; ad-hoc/unclear-scope work asks for a green light first. Destructive operations (force-push, reset --hard, branch deletion, skipping hooks) always require explicit confirmation, regardless of the above.
-- **Branch strategy:** {{BRANCH_STRATEGY}} (default recommendation: feature branches rebase onto main, then `--no-ff` merge; never merge main into a feature branch).
+- **Default branch:** `{{DEFAULT_BRANCH}}`
+- **Branch strategy:** {{BRANCH_STRATEGY}} (default recommendation: feature branches rebase onto `{{DEFAULT_BRANCH}}`, then `--no-ff` merge; never merge `{{DEFAULT_BRANCH}}` into a feature branch).
 
 ## 📋 Doc System
 
