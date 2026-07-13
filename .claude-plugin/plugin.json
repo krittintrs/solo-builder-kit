@@ -1,0 +1,13 @@
+{
+  "name": "solo-builder-kit",
+  "skills": [
+    "./skills/setup/setup-kit",
+    "./skills/loop/recap",
+    "./skills/loop/plan",
+    "./skills/loop/dev",
+    "./skills/loop/reviewer",
+    "./skills/loop/qa",
+    "./skills/loop/pr-prep",
+    "./skills/loop/release-cleanup"
+  ]
+}
