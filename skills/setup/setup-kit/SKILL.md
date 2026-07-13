@@ -69,11 +69,11 @@ If the project also targets another harness that reads `.agent/agents/` (Antigra
 
 Check for these, each `loop/` skill depends on at least one:
 
-| Skill | Source | Used by |
-|---|---|---|
-| `grill-with-docs` / `triage` | `npx skills add mattpocock/skills` | `loop/plan`, triage step (no kit skill) |
-| `scrutinize` | `npx skills add thananon/9arm-skills` | `loop/reviewer` |
-| `writing-plans` / `executing-plans` / `brainstorming` | `/plugin marketplace add obra/superpowers` | `loop/plan`, `loop/dev` |
+| Skill | Source | Verified against | Used by |
+|---|---|---|---|
+| `grill-with-docs` / `triage` | `npx skills add mattpocock/skills` | v1.1.0 | `loop/plan`, triage step (no kit skill) |
+| `scrutinize` | `npx skills add thananon/9arm-skills` | commit `a1fc303` (no version tags in that repo) | `loop/reviewer` |
+| `writing-plans` / `executing-plans` / `brainstorming` | `/plugin marketplace add obra/superpowers` | v6.1.1 | `loop/plan`, `loop/dev` |
 
 If any are missing, or present at a version this kit wasn't verified against (see this kit's `CHANGELOG.md` for the last-verified versions), warn explicitly and offer to run the install command above. Don't copy these skills' content into the project, that creates a stale fork.
 

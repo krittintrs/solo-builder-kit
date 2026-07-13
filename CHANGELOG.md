@@ -15,8 +15,8 @@ All notable changes to this repo are documented here. Format follows [Keep a Cha
 
 ### Prerequisites verified against
 - `mattpocock/skills` v1.1.0
-- `thananon/9arm-skills` (scrutinize)
-- `obra/superpowers` (writing-plans, executing-plans, brainstorming)
+- `thananon/9arm-skills` @ `a1fc303` (2026-06-14) — no version tags exist in this repo, pinned by commit instead
+- `obra/superpowers` v6.1.1
 
 ### Deliberately out of scope
 - Solo-vs-team branch in `setup-kit` — not yet decided whether this kit should support a multi-human team mode.

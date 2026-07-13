@@ -62,18 +62,18 @@ Steps 3 (Triage) and 4 (Read/Scope) deliberately have no kit skill, they're alre
 
 These aren't vendored into this kit, `setup-kit` checks for them and offers to install the real thing rather than shipping a copy that'll drift.
 
-| Skill | Install | Used by |
-|---|---|---|
-| `grill-with-docs`, `triage` | `npx skills add mattpocock/skills` | `loop/plan`, step 3 |
-| `scrutinize` | `npx skills add thananon/9arm-skills` | `loop/reviewer` |
-| `writing-plans`, `executing-plans`, `brainstorming` | `/plugin marketplace add obra/superpowers` | `loop/plan`, `loop/dev` |
+| Skill | Install | Verified against | Used by |
+|---|---|---|---|
+| `grill-with-docs`, `triage` | `npx skills add mattpocock/skills` | v1.1.0 | `loop/plan`, step 3 |
+| `scrutinize` | `npx skills add thananon/9arm-skills` | commit `a1fc303` (no version tags in that repo) | `loop/reviewer` |
+| `writing-plans`, `executing-plans`, `brainstorming` | `/plugin marketplace add obra/superpowers` | v6.1.1 | `loop/plan`, `loop/dev` |
 
-Last verified against: `mattpocock/skills` v1.1.0. See `CHANGELOG.md` when this is bumped.
+See `CHANGELOG.md` when these are bumped.
 
 ## Install
 
 ```bash
-npx skills@latest add <you>/solo-builder-kit
+npx skills@latest add krittintrs/solo-builder-kit
 ```
 
 Then run `setup-kit` once in your target project before using anything under `loop/`.
